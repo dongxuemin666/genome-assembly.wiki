@@ -1,4 +1,5 @@
  fastq-dump --defline-seq '@$sn[_$rn]/$ri' --split-files SRR900846
+铭记下载要用这个方式，trinity对文件的格式要求很严格，具体可见trinity的github。
 
 
 
